@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NLauncher</string>
+    <string name="lock_desc">Permet de verrouiller l\'écran par double tap sur l\'écran d\'accueil.</string>
+</resources>
